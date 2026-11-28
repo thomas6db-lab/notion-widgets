@@ -1,5 +1,5 @@
 {
-  "updated": "28/11 13:52",
+  "updated": "28/11 21:40",
   "timezone": "Europe/Brussels",
   "todayLabel": "28 november",
   "tomorrowLabel": "29 november",
@@ -90,6 +90,16 @@
       "location": "",
       "start": "2026-11-28T20:30:00",
       "end": "2026-11-28T22:00:00",
+      "allDay": false,
+      "day": "today",
+      "calendar": "thomas6db"
+    },
+    {
+      "uid": "fa3c60decbb649d9993a1b41ecd0cb0d@google.com",
+      "summary": "Laten weten Emile",
+      "location": "",
+      "start": "2026-11-28T22:00:00",
+      "end": "2026-11-28T22:30:00",
       "allDay": false,
       "day": "today",
       "calendar": "thomas6db"
