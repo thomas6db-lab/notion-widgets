@@ -1,45 +1,15 @@
 {
-  "updated": "29/11 19:11",
+  "updated": "30/11 01:19",
   "timezone": "Europe/Brussels",
-  "todayLabel": "29 november",
-  "tomorrowLabel": "30 november",
+  "todayLabel": "30 november",
+  "tomorrowLabel": "1 december",
   "today": [
     {
-      "uid": "68540329ff33427cae199d4e7015f2d3@google.com",
-      "summary": "Fixen Valencia + Stockholm + Parijs + Marokko",
+      "uid": "4a932ccffe5e4580af9dc3592303ece5@google.com",
+      "summary": "Nakijken Fayat",
       "location": "",
-      "start": "2026-11-29T09:00:00",
-      "end": "2026-11-29T12:00:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    },
-    {
-      "uid": "029c4f49bb6947afae1ee84c4fa35759@google.com",
-      "summary": "Conveo",
-      "location": "",
-      "start": "2026-11-29T14:00:00",
-      "end": "2026-11-29T18:00:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    },
-    {
-      "uid": "93b7feb93af74b749e9417630162593a@google.com",
-      "summary": "Fixen stages",
-      "location": "",
-      "start": "2026-11-29T18:15:00",
-      "end": "2026-11-29T19:45:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    },
-    {
-      "uid": "442c6925a49a494e8a6c92faffcfcf1a@google.com",
-      "summary": "Bring muis, toetsenbord, pinnetje",
-      "location": "",
-      "start": "2026-11-29T20:30:00",
-      "end": "2026-11-29T21:00:00",
+      "start": "2026-11-30T20:00:00",
+      "end": "2026-11-30T21:30:00",
       "allDay": false,
       "day": "today",
       "calendar": "thomas6db"
@@ -47,11 +17,11 @@
   ],
   "firstTomorrow": [
     {
-      "uid": "4a932ccffe5e4580af9dc3592303ece5@google.com",
-      "summary": "Nakijken Fayat",
+      "uid": "30a8ae258b0843b7881fe0c83a8b3c03@google.com",
+      "summary": "Demo Christophe AZMM site",
       "location": "",
-      "start": "2026-11-30T20:00:00",
-      "end": "2026-11-30T21:30:00",
+      "start": "2026-12-01T20:00:00",
+      "end": "2026-12-01T21:00:00",
       "allDay": false,
       "day": "tomorrow",
       "calendar": "thomas6db"
