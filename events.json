@@ -1,21 +1,9 @@
 {
-  "updated": "30/11 22:41",
+  "updated": "01/12 11:12",
   "timezone": "Europe/Brussels",
-  "todayLabel": "30 november",
-  "tomorrowLabel": "1 december",
+  "todayLabel": "1 december",
+  "tomorrowLabel": "2 december",
   "today": [
-    {
-      "uid": "4a932ccffe5e4580af9dc3592303ece5@google.com",
-      "summary": "Nakijken Fayat",
-      "location": "",
-      "start": "2026-11-30T20:00:00",
-      "end": "2026-11-30T21:30:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    }
-  ],
-  "firstTomorrow": [
     {
       "uid": "30a8ae258b0843b7881fe0c83a8b3c03@google.com",
       "summary": "Demo Christophe AZMM site",
@@ -23,8 +11,19 @@
       "start": "2026-12-01T20:00:00",
       "end": "2026-12-01T21:00:00",
       "allDay": false,
-      "day": "tomorrow",
+      "day": "today",
+      "calendar": "thomas6db"
+    },
+    {
+      "uid": "1c83506c14f645ca8c16e6f26a5c0520@google.com",
+      "summary": "Catch-up NYC roomies",
+      "location": "",
+      "start": "2026-12-01T21:30:00",
+      "end": "2026-12-01T23:00:00",
+      "allDay": false,
+      "day": "today",
       "calendar": "thomas6db"
     }
-  ]
+  ],
+  "firstTomorrow": []
 }
