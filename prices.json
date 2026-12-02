@@ -1,16 +1,16 @@
 {
-  "updated": "02/12 01:32 UTC",
-  "eurRate": 0.91684,
+  "updated": "02/12 23:59 UTC",
+  "eurRate": 0.92115,
   "assets": {
     "btc": {
-      "priceEur": 55019,
-      "changeEur": 553.56,
-      "changePct": 1.02
+      "priceEur": 54272,
+      "changeEur": -629.9,
+      "changePct": -1.15
     },
     "ada": {
-      "priceEur": 0.1357,
-      "changeEur": 0.0007,
-      "changePct": 0.55
+      "priceEur": 0.1323,
+      "changeEur": -0.0043,
+      "changePct": -3.11
     },
     "googl": null,
     "eunl": null,
