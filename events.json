@@ -1,19 +1,30 @@
 {
-  "updated": "02/12 09:00",
+  "updated": "03/12 11:06",
   "timezone": "Europe/Brussels",
-  "todayLabel": "2 december",
-  "tomorrowLabel": "3 december",
-  "today": [],
+  "todayLabel": "3 december",
+  "tomorrowLabel": "4 december",
+  "today": [
+    {
+      "uid": "3rofb4qo1mrtvep66jk4ltun11@google.com",
+      "summary": "Eten + Marokko",
+      "location": "",
+      "start": "2026-12-03T20:00:00",
+      "end": "2026-12-04T00:00:00",
+      "allDay": false,
+      "day": "today",
+      "calendar": "thomas6db"
+    }
+  ],
   "firstTomorrow": [
     {
-      "uid": "040000008200E00074C5B7101A82E00800000000EA0ACFDB2E77DD010000000000000000100000001DDC1E10F595154B9C9880416B679E04",
-      "summary": "Lunch with Thomas",
-      "location": "Microsoft Teams Meeting",
-      "start": "2026-12-03T12:00:00",
-      "end": "2026-12-03T13:00:00",
+      "uid": "1721607--1179705713-0@timeedit.com",
+      "summary": "F000717A. Financial Risk Management, F000735A. Financial Risk Management, hoorcollege, REMOTE",
+      "location": "Online",
+      "start": "2026-12-04T14:00:00",
+      "end": "2026-12-04T17:00:00",
       "allDay": false,
       "day": "tomorrow",
-      "calendar": "thomas6db"
+      "calendar": "timeedit"
     }
   ]
 }
