@@ -1,5 +1,5 @@
 {
-  "updated": "04/12 08:07",
+  "updated": "04/12 16:54",
   "timezone": "Europe/Brussels",
   "todayLabel": "4 december",
   "tomorrowLabel": "5 december",
@@ -27,11 +27,11 @@
   ],
   "firstTomorrow": [
     {
-      "uid": "d3f959159c084c6a9646384372e989ba@google.com",
-      "summary": "Tool AZMM",
+      "uid": "9ffb652486134f1eb314ebe52b0021a8@google.com",
+      "summary": "Conveo",
       "location": "",
-      "start": "2026-12-05T08:00:00",
-      "end": "2026-12-05T18:30:00",
+      "start": "2026-12-05T08:30:00",
+      "end": "2026-12-05T12:00:00",
       "allDay": false,
       "day": "tomorrow",
       "calendar": "thomas6db"
