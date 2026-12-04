@@ -1,21 +1,9 @@
 {
-  "updated": "03/12 11:06",
+  "updated": "04/12 08:07",
   "timezone": "Europe/Brussels",
-  "todayLabel": "3 december",
-  "tomorrowLabel": "4 december",
+  "todayLabel": "4 december",
+  "tomorrowLabel": "5 december",
   "today": [
-    {
-      "uid": "3rofb4qo1mrtvep66jk4ltun11@google.com",
-      "summary": "Eten + Marokko",
-      "location": "",
-      "start": "2026-12-03T20:00:00",
-      "end": "2026-12-04T00:00:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    }
-  ],
-  "firstTomorrow": [
     {
       "uid": "1721607--1179705713-0@timeedit.com",
       "summary": "F000717A. Financial Risk Management, F000735A. Financial Risk Management, hoorcollege, REMOTE",
@@ -23,8 +11,30 @@
       "start": "2026-12-04T14:00:00",
       "end": "2026-12-04T17:00:00",
       "allDay": false,
-      "day": "tomorrow",
+      "day": "today",
       "calendar": "timeedit"
+    },
+    {
+      "uid": "A953729A-50AC-4134-A1F7-9BBB61D694C2",
+      "summary": "Capitant Alumni Event - Wine tasting",
+      "location": "",
+      "start": "2026-12-04T19:00:00",
+      "end": "2026-12-04T23:00:00",
+      "allDay": false,
+      "day": "today",
+      "calendar": "thomas6db"
+    }
+  ],
+  "firstTomorrow": [
+    {
+      "uid": "d3f959159c084c6a9646384372e989ba@google.com",
+      "summary": "Tool AZMM",
+      "location": "",
+      "start": "2026-12-05T08:00:00",
+      "end": "2026-12-05T18:30:00",
+      "allDay": false,
+      "day": "tomorrow",
+      "calendar": "thomas6db"
     }
   ]
 }
