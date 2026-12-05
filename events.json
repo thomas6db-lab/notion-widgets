@@ -1,5 +1,5 @@
 {
-  "updated": "05/12 05:12",
+  "updated": "05/12 14:24",
   "timezone": "Europe/Brussels",
   "todayLabel": "5 december",
   "tomorrowLabel": "6 december",
@@ -40,26 +40,6 @@
       "location": "",
       "start": "2026-12-05T20:30:00",
       "end": "2026-12-05T21:00:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    },
-    {
-      "uid": "67ebbff4135a47c5aacb15dc066da678@google.com",
-      "summary": "Otto bellen",
-      "location": "",
-      "start": "2026-12-05T21:00:00",
-      "end": "2026-12-05T21:30:00",
-      "allDay": false,
-      "day": "today",
-      "calendar": "thomas6db"
-    },
-    {
-      "uid": "64816a00551a4b298f9bb60c51ff2116@google.com",
-      "summary": "Nelson bellen",
-      "location": "",
-      "start": "2026-12-05T21:30:00",
-      "end": "2026-12-05T22:00:00",
       "allDay": false,
       "day": "today",
       "calendar": "thomas6db"
